@@ -62,3 +62,28 @@ The initial matrix links all 20 listed requirements to at least one test case an
 
 ## Authoring note
 The test setup currently records the project's stated reference device and browser. Record actual execution date, tester, actual result, status and evidence separately when tests are executed.
+
+## Phase 2 – Test Execution & Bug Reporting
+
+A total of 28 test cases were executed against SauceDemo.
+
+| Result | Number of test cases |
+|---|---:|
+| PASS | 26 |
+| FAIL | 2 |
+| **Total** | **28** |
+
+**Pass rate:** 92.86%
+
+### Defects identified
+
+| Bug ID | Title | Severity | Priority | Related test case |
+|---|---|---|---|---|
+| BUG-001 | Checkout completion redirects to Login page | Major | High | TC-028 |
+| BUG-002 | Incorrect validation message when all checkout fields are empty | Minor | Medium | TC-021 |
+
+### Phase 2 deliverables
+
+- [Test Execution Results](Test-Execution/Test-Execution-Results.xlsx)
+- [Bug Reports](Bug-Reports/Bug-Reports.xlsx)
+- [Phase 2 Test Execution Report](Reports/Phase-2-Test-Execution-Report.md)
